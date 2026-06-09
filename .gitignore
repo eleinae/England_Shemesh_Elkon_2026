@@ -1,0 +1,30 @@
+# Outputs
+output/
+*.png
+*.pdf
+
+# Data (do not commit large/raw input files)
+data/*
+!data/asd_broad_genes.csv
+!data/asd_narrow_genes.csv
+!data/G13_promoter_driver_genes_domino_input.txt
+!data/sfari_lowest_LOEUF_broad_genes_for_DOMINO.txt
+!data/sfari_lowest_LOEUF_narrow_genes_for_DOMINO.txt
+!data/genes_with_LOEUF_decile_and_tissues_count3.csv
+!data/gencode_v46_gene_length_gc_annotations.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+results/*
+!results/.gitkeep
+!data/consolidated_clusters.csv
+!data/s2_nakamura_annotated_promoter_context_hg38_strict2kb.csv
