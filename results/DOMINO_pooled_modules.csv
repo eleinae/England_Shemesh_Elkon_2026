@@ -1,0 +1,12 @@
+module,nodes,broad_input,nonubiquitous_input,network_added,top_GO_ID,top_GO_term,ontology,qval
+1,84,42,2,40,GO:0006325,chromatin organization,BP,3.13427739630302e-47
+2,45,23,1,21,GO:0008380,RNA splicing,BP,8.431113939676079e-36
+3,61,13,14,34,GO:0030054,cell junction,CC,6.337166001407409e-34
+4,44,13,6,25,GO:1990907,beta-catenin-TCF complex,CC,1.488457831216586e-09
+5,30,14,2,14,GO:0140110,transcription regulator activity,MF,6.977430325581795e-18
+6,24,12,1,11,GO:0070603,SWI/SNF superfamily-type complex,CC,9.89107731434202e-21
+7,24,12,0,12,GO:0006325,chromatin organization,BP,4.156386010456691e-17
+8,43,5,8,30,GO:0005245,voltage-gated calcium channel activity,MF,1.239150549237338e-35
+9,31,10,0,21,GO:0031332,RNAi effector complex,CC,1.961817124811669e-23
+10,9,5,1,3,GO:0097485,neuron projection guidance,BP,2.188284230159304e-05
+11,23,3,3,17,GO:0030054,cell junction,CC,6.505425525203555e-14

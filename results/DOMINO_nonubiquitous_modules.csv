@@ -1,0 +1,9 @@
+module,nodes,broad_input,nonubiquitous_input,network_added,top_GO_ID,top_GO_term,ontology,qval
+1,50,0,25,25,GO:0097060,synaptic membrane,CC,8.507270506948574e-28
+2,11,0,6,5,GO:0001518,voltage-gated sodium channel complex,CC,1.536604189900335e-16
+3,14,0,6,8,GO:0034329,cell junction assembly,BP,0.0002519517098398
+4,10,0,5,5,GO:0007411,axon guidance,BP,2.503981571452867e-07
+5,6,0,3,3,GO:0019935,cyclic-nucleotide-mediated signaling,BP,3.462875063088111e-05
+6,3,0,2,1,GO:0098960,postsynaptic neurotransmitter receptor activity,MF,0.1615985548691852
+7,3,0,2,1,GO:0098632,cell-cell adhesion mediator activity,MF,0.092594891799677
+8,3,0,2,1,GO:1902711,GABA-A receptor complex,CC,9.331428883047268e-07
