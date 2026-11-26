@@ -24,7 +24,5 @@ venv/
 .DS_Store
 .vscode/
 .idea/
-results/*
-!results/.gitkeep
 !data/consolidated_clusters.csv
 !data/s2_nakamura_annotated_promoter_context_hg38_strict2kb.csv
