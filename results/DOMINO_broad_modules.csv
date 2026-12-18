@@ -1,0 +1,13 @@
+module,nodes,broad_input,nonubiquitous_input,network_added,top_GO_ID,top_GO_term,ontology,qval
+1,79,42,0,37,GO:0006325,chromatin organization,BP,3.105785157847916e-46
+2,46,23,0,23,GO:0008380,RNA splicing,BP,2.198129041420521e-37
+3,52,21,0,31,GO:0030054,cell junction,CC,1.997480667128093e-27
+4,32,17,0,15,GO:0006366,transcription by RNA polymerase II,BP,1.255547444802171e-18
+5,30,14,0,16,GO:0003712,transcription coregulator activity,MF,1.511656533231394e-16
+6,26,13,0,13,GO:0005096,GTPase activator activity,MF,2.339826416465405e-18
+7,22,12,0,10,GO:0006325,chromatin organization,BP,1.15389088127488e-14
+8,23,12,0,11,GO:0008278,cohesin complex,CC,1.364117622499701e-08
+9,23,12,0,11,GO:0070603,SWI/SNF superfamily-type complex,CC,4.758722134164165e-26
+10,33,13,0,20,GO:1990907,beta-catenin-TCF complex,CC,9.957944279184705e-08
+11,32,10,0,22,GO:0031332,RNAi effector complex,CC,2.96020671450064e-20
+12,7,5,0,2,GO:0002116,semaphorin receptor complex,CC,3.760878231963687e-05

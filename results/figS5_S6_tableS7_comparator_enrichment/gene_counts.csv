@@ -1,0 +1,11 @@
+gene_set,input_genes,lowest_decile_genes,eligible_genes
+Invitae_Brain_Malformation_Pane,163,66,52
+Parkinsons,228,52,39
+Schizophrenia_CurrentRecommende,560,82,68
+CHD,210,73,56
+OncoKB_Cancer,1236,441,358
+Epilepsy_Bahlo,1016,345,295
+Intellectual_disability_HP0001249,2089,602,511
+ASD_broad,233,233,181
+ASD_nonubiquitous,47,47,43
+ASD_pooled,280,280,224

@@ -1,0 +1,3 @@
+GO_ID,term,N_background,K_Wnt_background,n_module_in_background,k_overlap,p_value,fold_enrichment,overlap_symbols,p_bonferroni_two_terms
+GO:0016055,Wnt signaling pathway,577,16,6,5,4.9234128175246925e-08,30.052083333333336,DAAM1;WNT2B;WNT3;WNT4;WNT5B,9.846825635049385e-08
+GO:0035567,non-canonical Wnt signaling pathway,577,6,6,2,0.001329016121604267,32.05555555555555,DAAM1;WNT4,0.002658032243208534

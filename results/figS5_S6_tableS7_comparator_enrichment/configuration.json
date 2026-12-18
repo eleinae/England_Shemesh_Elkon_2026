@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "excluded_sheets": [
+    "Alzheimer"
+  ],
+  "script_sha256": "edcdd9e2594433cf18a25559623e4dc9ac624ff5fddab0c61b93175a88af1bdb",
+  "source_sha256": {
+    "clusters": "05f0029132a695be020a2daeb5f15aec7eaa0ce7631858e511da21aa755bddaf",
+    "annotations": "2db3cea94cae136a593339468b6c568f42420a27fb2f8c24f4efa63aef29ae8d",
+    "loeuf": "b0847bca460443b5aaaabb3ed5836ffc9986b1b672d0aa75f06bf0db68143fee",
+    "disease_lists": "cdd7f8fc23f7edd963e00b1e5527075712705379ce67b27d5e5cea0cf833b435",
+    "asd_lists": "ee23d06e3d45c3cf44c671db48cf5c69490367cb1da98eb52351bc9c90796cc5",
+    "epilepsy": "dc38e314795cf176861f48ef79afa83cf0d9a262dd70c2839fd1b10760030416",
+    "id_list": "d78e793788dc27e23fbb89abc60b42f573f86513e8e67256612fd67d45639670"
+  },
+  "definition": "strict_TPM0.3_cutoff35",
+  "lowest_label": 0,
+  "asd_groups": [
+    "broad",
+    "nonubiquitous",
+    "pooled"
+  ],
+  "python": "3.13.18",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

@@ -1,0 +1,8 @@
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+statsmodels>=0.14
+scipy>=1.11
+openpyxl>=3.1
+pyfaidx>=0.7   # only for annotate_nakamura_promoters.py, nakamura_hybrid_promoter_mapping.py, gene_length_gc_annotations.py
+seaborn>=0.12
