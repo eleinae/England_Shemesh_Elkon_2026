@@ -59,7 +59,7 @@ def main():
     herring_promoter_genes = set(herring_promoter["gene_name"].dropna())
     print(f"  L5-6_TLE4 x G13 (down_4) genes: {len(herring_promoter_genes):,}")
     print("\nLoading Nakamura promoter DNVs...")
-    variants = pd.read_excel(NAKAMURA_XLSX, sheet_name=NAKAMURA_SHEET)
+    variants = pd.read_excel(NAKAMURA_XLSX, sheet_name=NAKAMURA_SHEET, header=1)
     variants[NAKAMURA_PHENOTYPE_COL] = variants[NAKAMURA_PHENOTYPE_COL].astype(str).str.strip()
     variants["gene_upper"]           = variants[NAKAMURA_GENE_COL].map(clean_gene)
 
