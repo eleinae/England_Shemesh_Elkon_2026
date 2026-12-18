@@ -55,6 +55,10 @@ def main():
             b=t.set_index(["Cell-type trajectory","Kinetic program (code)"],verify_integrity=True).loc[a.index]
             close(a.x_overlap,b["ASD genes in cluster"])
             valid=a.x_overlap.gt(0)
+            close(a.loc[~valid, "bh_input_p"], b.loc[~valid, "P-value"])
+            expected_fdr = np.where(a.loc[~valid, "bh_input_p"].notna(), 1.0, np.nan)
+            close(expected_fdr, b.loc[~valid, "FDR"])
+            print(label, int((~valid).sum()), "zero-overlap rows checked for BH inputs and workbook FDR")
             close(a.loc[valid,["adjusted_logit_OR","adjusted_logit_p","adjusted_logit_FDR"]],
                   b.loc[valid,["Odds ratio","P-value","FDR"]])
         print(label,n,"BH inputs,",hits,"discoveries")
